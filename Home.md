@@ -36,11 +36,3 @@ OR
 
 event service will be available on `localhost:8080`
 
-***
-
-# Architecture:
-![](https://github.com/muhamed-hassan/messaging-poc/blob/master/docs/activemq.png)
-
-![](https://github.com/muhamed-hassan/messaging-poc/blob/master/docs/kafka.png)
-
-![](https://github.com/muhamed-hassan/messaging-poc/blob/master/docs/rabbitmq.png)

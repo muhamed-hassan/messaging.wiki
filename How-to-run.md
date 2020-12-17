@@ -1,3 +1,5 @@
+`cd messaging-poc`
+
 `mvn clean package`
 
 `docker network create -d bridge messaging-poc-network`

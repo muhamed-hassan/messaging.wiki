@@ -14,5 +14,5 @@ Tools: Any Java IDE, Maven, Kafka, RabbitMQ, ActiveMQ, MongoDB and Docker.
 
 ***
 
-event service will be available on `localhost:8080`
+Event API docs will be available on `http://localhost:8080/swagger-ui/`
 

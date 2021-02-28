@@ -6,12 +6,18 @@
 
 after packaging the service and creating the docker network that will contain the containers of app, db and the broker, you need to choose which broker should be available to your service according to a spring-boot profile.
 
+
+***
+
+
+>**-- To use ActiveMQ:**
+
 `docker-compose -f docker-compose-activemq.yml -f docker-compose-db-and-app.yml --env-file ./message-brokers/activemq/.env.activemq up`
 
-OR
+>**-- To use Kafka:**
 
 `docker-compose -f docker-compose-kafka.yml -f docker-compose-db-and-app.yml --env-file ./message-brokers/kafka/.env.kafka up`
 
-OR
+>**-- To use RabbitMQ:**
 
 `docker-compose -f docker-compose-rabbitmq.yml -f docker-compose-db-and-app.yml --env-file ./message-brokers/rabbitmq/.env.rabbitmq up`

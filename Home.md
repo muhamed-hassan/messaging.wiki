@@ -4,7 +4,7 @@
 
 ## Description:
 
-Messaging POC (producer/consumer) using different messaging systems: Kafka, RabbitMQ and ActiveMQ
+Messaging POC (producer/consumer) using different messaging systems: ActiveMQ, RabbitMQ and Kafka
 
 ***
 

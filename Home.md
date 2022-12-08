@@ -8,5 +8,7 @@ Messaging POC (producer/consumer) using different messaging systems: Kafka, Rabb
 
 ***
 
-Event API docs will be available on `http://localhost:8080/swagger-ui/`
+This [tool](https://www.postman.com/downloads/) is recommended to interact with those REST-API-SERVICEs.
+
+To get more visibility, you can use this awesome 😍 command_line-utility [`CURL`](https://curl.se/docs/manpage.html)
 

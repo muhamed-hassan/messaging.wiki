@@ -8,7 +8,7 @@ Messaging POC (producer/consumer) using different messaging systems: Kafka, Rabb
 
 ***
 
-This [tool](https://www.postman.com/downloads/) is recommended to interact with those REST-API-SERVICEs.
+This [tool](https://www.postman.com/downloads/) is recommended to interact with this REST-API-SERVICE.
 
 To get more visibility, you can use this awesome 😍 command_line-utility [`CURL`](https://curl.se/docs/manpage.html)
 

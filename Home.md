@@ -4,7 +4,7 @@
 
 ## Description:
 
-Messaging POC (producer/consumer) using different messaging systems: [ActiveMQ](https://activemq.apache.org/), [RabbitMQ](https://www.rabbitmq.com/) and [Kafka](https://kafka.apache.org/)
+Messaging POC (producer/consumer) using different message brokers: [ActiveMQ](https://activemq.apache.org/), [RabbitMQ](https://www.rabbitmq.com/) and [Kafka](https://kafka.apache.org/)
 
 ***
 

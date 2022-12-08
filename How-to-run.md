@@ -4,7 +4,7 @@
 
 `docker network create -d bridge messaging-poc-network`
 
-after packaging the service and creating the docker network that will contain the containers of app, db and the broker, you need to choose which broker should be available to your service according to a spring-boot profile.
+After packaging the service and creating the docker network that will contain the containers of app, db and the broker, you need to choose which broker should be available to your service according to a spring-boot profile.
 
 
 ***

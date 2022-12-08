@@ -18,6 +18,6 @@ after packaging the service and creating the docker network that will contain th
 
 `docker-compose -f docker-compose-rabbitmq.yml -f docker-compose-db-and-app.yml --env-file ./message-brokers/rabbitmq/.env.rabbitmq up`
 
->**-- To use Kafka:**
+>**-- To use [`Kafka`](https://kafka.apache.org/):**
 
 `docker-compose -f docker-compose-kafka.yml -f docker-compose-db-and-app.yml --env-file ./message-brokers/kafka/.env.kafka up`

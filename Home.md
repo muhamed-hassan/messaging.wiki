@@ -8,9 +8,7 @@ Messaging POC (producer/consumer) using different message brokers: [ActiveMQ](ht
 
 ***
 
-This [tool](https://www.postman.com/downloads/) is recommended to interact with this REST-API-SERVICE.
-
-To get more visibility, you can use this awesome 😍 command_line-utility [`CURL`](https://curl.se/docs/manpage.html)
+To get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
 
 Just check this [`controller`](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/task/interfaces/rest/controllers/EventController.java) to build the request-url along with corresponding [`http-verbs`](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) as `http://localhost:8080/events/[VAR]`. Replace `VAR` as endpoints definitions.
 

@@ -1,3 +1,5 @@
+**`AnalyticsController::prepareReportRequest()`**
+
 - Controller: `AnalyticsController`
 - POST  `/v1/analytics/cash-out-report`
 - Request:
@@ -8,9 +10,11 @@
   - Body: NONE
   - HttpStatus: 202
 
-`AnalyticsController::prepareReportRequest()`
+> **Endpoint call example:** `curl --verbose --data '{ "year": "2023" }' --header "Content-Type: application/json" --request POST http://localhost:8080/v1/analytics/cash-out-report`
 
 ***
+
+**`AnalyticsController::getCashOutReport()`**
 
 - Controller: `AnalyticsController`
 - GET  `/v1/analytics/cash-out-report/{year[int32]}`
@@ -20,4 +24,4 @@
   - Body: CashOutReport `{summation: float, monthlySpendings: List<MonthlySpending>}`
   - HttpStatus: 200
 
-`AnalyticsController::getCashOutReport()`
+> **Endpoint call example:** `curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v1/analytics/cash-out-report/2023`

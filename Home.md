@@ -10,5 +10,5 @@ Messaging POC (producer/consumer) using a message broker called [ActiveMQ](https
 
 To get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
 
-Just check this [`controller`](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/task/interfaces/rest/controllers/EventController.java) to build the request-url along with corresponding [`http-verbs`](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) as `http://localhost:8080/events/[VAR]`. Replace `VAR` as endpoints definitions.
+Just check this [`controller`](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/interfaces/rest/controllers/AnalyticsControllerImpl.java) to build the request-url along with corresponding [`http-verbs`](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods).
 

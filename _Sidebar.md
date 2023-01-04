@@ -1,1 +1,2 @@
 1. [Architecture](https://github.com/muhamed-hassan/messaging-poc/wiki/Architecture)
+2. [Interface integration contract](https://github.com/muhamed-hassan/messaging-poc/wiki/Interface-integration-contract)

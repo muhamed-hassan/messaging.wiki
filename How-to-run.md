@@ -6,10 +6,6 @@
 
 ***
 
-## Test prepare-cash-out-report endpoint example:
+> **Test prepare-cash-out-report endpoint example:** `curl --verbose --data '{ "year": "2023" }' --header "Content-Type: application/json" --request POST http://localhost:8080/v1/analytics/cash-out-report`
 
-`curl --verbose --data '{ "year": "2023" }' --header "Content-Type: application/json" --request POST http://localhost:8080/v1/analytics/cash-out-report`
-
-## Test get-cash-out-report endpoint example:
-
-`curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v1/analytics/cash-out-report/2023`
+> **Test get-cash-out-report endpoint example:** `curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v1/analytics/cash-out-report/2023`

@@ -3,8 +3,8 @@
 - Controller: `AnalyticsController`
 - POST  `/v1/analytics/cash-out-report`
 - Request:
-  - Body: CashOutReportRequest `{year: int32}`
-  - Request Headers:
+  - Body: `{year: int32}`
+  - Headers:
     - Content-Type: `application/json`
 - Response:
   - HttpStatus: 202
@@ -37,11 +37,11 @@ curl --verbose --data '{ "year": "2023" }' --header "Content-Type: application/j
 ### **[`AnalyticsController::getCashOutReport()`](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/interfaces/rest/controllers/AnalyticsControllerImpl.java)**
 
 - Controller: `AnalyticsController`
-- GET  `/v1/analytics/cash-out-report/{year[int32]}`
+- GET  `/v1/analytics/cash-out-report/{year}`
+  - year => int32
 - Request:
-  - Body: NONE
 - Response:
-  - Body: CashOutReport `{summation: float, monthlySpendings: List<MonthlySpending>}`
+  - Body: `{summation: float, monthlySpendings: [{amount: float, month: text}, ...]}`
   - HttpStatus: 200
 
 > **Endpoint request example:** 

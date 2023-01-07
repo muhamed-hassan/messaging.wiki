@@ -13,7 +13,7 @@
 
 ***
 
-**`AnalyticsController::getCashOutReport()`**
+### **[`AnalyticsController::getCashOutReport()`](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/interfaces/rest/controllers/AnalyticsControllerImpl.java)**
 
 - Controller: `AnalyticsController`
 - GET  `/v1/analytics/cash-out-report/{year[int32]}`

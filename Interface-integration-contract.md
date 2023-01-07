@@ -40,6 +40,8 @@ curl --verbose --data '{ "year": "2023" }' --header "Content-Type: application/j
 - GET  `/v1/analytics/cash-out-report/{year}`
   - year => int32
 - Request:
+  - Headers:
+    - Accept: `application/json`
 - Response:
   - Body: `{summation: float, monthlySpendings: [{amount: float, month: text}, ...]}`
   - HttpStatus: 200

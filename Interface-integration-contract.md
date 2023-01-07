@@ -1,4 +1,4 @@
-**`AnalyticsController::prepareReportRequest()`**
+### **[`AnalyticsController::prepareReportRequest()`](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/interfaces/rest/controllers/AnalyticsControllerImpl.java)**
 
 - Controller: `AnalyticsController`
 - POST  `/v1/analytics/cash-out-report`
@@ -7,7 +7,6 @@
   - Request Headers:
     - Content-Type: `application/json`
 - Response:
-  - Body: NONE
   - HttpStatus: 202
 
 > **Endpoint call example:** `curl --verbose --data '{ "year": "2023" }' --header "Content-Type: application/json" --request POST http://localhost:8080/v1/analytics/cash-out-report`

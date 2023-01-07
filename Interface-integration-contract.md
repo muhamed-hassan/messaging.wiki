@@ -9,7 +9,17 @@
 - Response:
   - HttpStatus: 202
 
-> **Endpoint call example:** `curl --verbose --data '{ "year": "2023" }' --header "Content-Type: application/json" --request POST http://localhost:8080/v1/analytics/cash-out-report`
+> **Endpoint request example:** 
+
+```
+curl --verbose --data '{ "year": "2023" }' --header "Content-Type: application/json" --request POST http://localhost:8080/v1/analytics/cash-out-report
+```
+
+> **Endpoint response example:**
+
+```
+...
+```
 
 ***
 
@@ -23,4 +33,14 @@
   - Body: CashOutReport `{summation: float, monthlySpendings: List<MonthlySpending>}`
   - HttpStatus: 200
 
-> **Endpoint call example:** `curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v1/analytics/cash-out-report/2023`
+> **Endpoint request example:** 
+
+```
+curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v1/analytics/cash-out-report/2023
+```
+
+> **Endpoint response example:**
+
+```
+...
+```

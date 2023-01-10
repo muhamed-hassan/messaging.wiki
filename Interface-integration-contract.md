@@ -1,13 +1,15 @@
 ### **[`AnalyticsController::prepareReportRequest()`](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/interfaces/rest/controllers/AnalyticsControllerImpl.java)**
 
-- Controller: `AnalyticsController`
-- POST  `/v1/analytics/cash-out-report`
-- Request:
+- **Controller:** `AnalyticsController`
+- **POST**  `/v1/analytics/cash-out-report`
+- **Request:**
   - Body: `{year: unsigned int32}`
   - Headers:
     - Content-Type: `application/json`
-- Response:
+- **Response:**
   - HttpStatus: 202
+- **Semi data storage WRITE:**
+  - Produce message containing cash-out report request
 
 > **Endpoint request example:** 
 
@@ -36,15 +38,17 @@ curl --verbose --data '{ "year": "2023" }' --header "Content-Type: application/j
 
 ### **[`AnalyticsController::getCashOutReport()`](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/interfaces/rest/controllers/AnalyticsControllerImpl.java)**
 
-- Controller: `AnalyticsController`
-- GET  `/v1/analytics/cash-out-report/{year}`
+- **Controller:** `AnalyticsController`
+- **GET**  `/v1/analytics/cash-out-report/{year}`
   - year => unsigned int32
-- Request:
+- **Request:**
   - Headers:
     - Accept: `application/json`
-- Response:
+- **Response:**
   - Body: `{summation: float, monthlySpendings: [{amount: float, month: text}, ...]}`
   - HttpStatus: 200
+- **Data storage READ:**
+  - Get cash-out report using a year
 
 > **Endpoint request example:** 
 

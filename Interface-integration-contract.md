@@ -3,7 +3,7 @@
 - Controller: `AnalyticsController`
 - POST  `/v1/analytics/cash-out-report`
 - Request:
-  - Body: `{year: int32}`
+  - Body: `{year: unsigned int32}`
   - Headers:
     - Content-Type: `application/json`
 - Response:
@@ -38,7 +38,7 @@ curl --verbose --data '{ "year": "2023" }' --header "Content-Type: application/j
 
 - Controller: `AnalyticsController`
 - GET  `/v1/analytics/cash-out-report/{year}`
-  - year => int32
+  - year => unsigned int32
 - Request:
   - Headers:
     - Accept: `application/json`

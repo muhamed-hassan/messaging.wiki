@@ -14,4 +14,4 @@
 
 * [SQL > DML](https://en.wikipedia.org/wiki/Data_manipulation_language)
   - [Select]()
-  - [Group-By]((https://en.wikipedia.org/wiki/Group_by_(SQL)))
+  - [Group-By](https://en.wikipedia.org/wiki/Group_by_(SQL))

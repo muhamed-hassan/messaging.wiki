@@ -12,4 +12,6 @@
 
 * [Aggregate function](https://en.wikipedia.org/wiki/Aggregate_function)
 
-* [SQL > DML > Group-By](https://en.wikipedia.org/wiki/Group_by_(SQL))
+* [SQL > DML](https://en.wikipedia.org/wiki/Data_manipulation_language)
+  - [Select]()
+  - [Group-By]((https://en.wikipedia.org/wiki/Group_by_(SQL)))

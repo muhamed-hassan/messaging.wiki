@@ -11,3 +11,5 @@
 * [Mathematics](https://en.wikipedia.org/wiki/Mathematics)
 
 * [Aggregate function](https://en.wikipedia.org/wiki/Aggregate_function)
+
+* [SQL > DML > Group-By](https://en.wikipedia.org/wiki/Group_by_(SQL))

@@ -16,3 +16,4 @@
   - [Select](https://en.wikipedia.org/wiki/Select_(SQL))
   - [Join](https://en.wikipedia.org/wiki/Join_(SQL))
   - [Group-By](https://en.wikipedia.org/wiki/Group_by_(SQL))
+  - [Having](https://en.wikipedia.org/wiki/Having_(SQL))

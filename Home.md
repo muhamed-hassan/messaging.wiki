@@ -1,3 +1,7 @@
+![data-analysis-vector-minimal-illustration_104589-1710](https://user-images.githubusercontent.com/17825804/221245012-c34f0feb-3bd6-4a3e-a55c-8b7741c4df96.jpg)
+
+***
+
 Nice to check this [valuable reference](https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html) upon need according to use cases on hand.
 
 ***

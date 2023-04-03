@@ -4,6 +4,9 @@
 - **POST**  `/v1/analytics/cash-out-report`
 - **Request:**
   - Body: `{year: unsigned int32}`
+    - Constraints:
+      - `year`
+        - is invalid => allowed range is [(currentYear - 5), currentYear] AKA only 5 years backwards is allowed 
   - Headers:
     - Content-Type: `application/json`
 - **Response:**

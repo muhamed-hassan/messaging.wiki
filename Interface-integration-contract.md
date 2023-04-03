@@ -44,6 +44,7 @@ curl --verbose --data '{ "year": "2023" }' --header "Content-Type: application/j
 - **Controller:** `AnalyticsController`
 - **GET**  `/v1/analytics/cash-out-report/{year}`
   - year => unsigned int32
+    - is invalid => allowed range is [(currentYear - 5), currentYear] AKA only 5 years backwards is allowed 
 - **Request:**
   - Headers:
     - Accept: `application/json`

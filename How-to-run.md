@@ -1,8 +1,12 @@
 # Steps:
 
-- Run DB using [`those configs`](https://github.com/muhamed-hassan/messaging-poc/tree/master/db)
-- Run Message-Broker [`those configs`](https://github.com/muhamed-hassan/messaging-poc/tree/master/message-broker)
-- Run analytics-api using IDE via [**`main()`**](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/Launcher.java)
+* Run DB using [`those configs`](https://github.com/muhamed-hassan/messaging-poc/tree/master/db)
+  - Connection configuration: 
+    - ![image](https://user-images.githubusercontent.com/17825804/230855427-79d4ab06-1a84-4ad3-bdd7-2e64f0da8d5e.png)
+
+* Run Message-Broker [`those configs`](https://github.com/muhamed-hassan/messaging-poc/tree/master/message-broker)
+
+* Run analytics-api using IDE via [**`main()`**](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/Launcher.java)
 
 ***
 

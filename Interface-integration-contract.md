@@ -4,7 +4,7 @@
 - **POST**  `/v1/analytics/cash-out-report`
 - **Request:**
   - Body: `{year: unsigned int32}`
-    - Constraints:
+    - [Constraints](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/interfaces/rest/controllers/Validator.java):
       - `year`
         - is invalid => allowed range is [(currentYear - 5), currentYear] AKA only 5 years backwards is allowed 
   - Headers:

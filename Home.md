@@ -4,7 +4,7 @@
 
 ### Prerequisites:
 
-* [CRUD operations example using a RESTful Web Service](https://github.com/muhamed-hassan/customer-service-api)
+[CRUD operations example using a RESTful Web Service](https://github.com/muhamed-hassan/customer-service-api)
 
 ***
 

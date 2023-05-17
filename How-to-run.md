@@ -27,3 +27,5 @@
   - [Join](https://en.wikipedia.org/wiki/Join_(SQL))
   - [Group-By](https://en.wikipedia.org/wiki/Group_by_(SQL))
   - [Having](https://en.wikipedia.org/wiki/Having_(SQL))
+
+* [Example](https://github.com/muhamed-hassan/messaging-poc/wiki/data-aggregation-example)

@@ -1,4 +1,4 @@
-### **[`AnalyticsController::prepareReportRequest()`](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/interfaces/rest/controllers/AnalyticsControllerImpl.java)**
+### **[`AnalyticsController::prepareReportRequest()`](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/interfaces/rest/controllers/AnalyticsController.java)**
 
 - **Controller:** `AnalyticsController`
 - **POST**  `/v1/analytics/cash-out-report`
@@ -39,7 +39,7 @@ curl --verbose --data '{ "year": "2023" }' --header "Content-Type: application/j
 
 ***
 
-### **[`AnalyticsController::getCashOutReport()`](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/interfaces/rest/controllers/AnalyticsControllerImpl.java)**
+### **[`AnalyticsController::getCashOutReport()`](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/interfaces/rest/controllers/AnalyticsController.java)**
 
 - **Controller:** `AnalyticsController`
 - **GET**  `/v1/analytics/cash-out-report/{year}`

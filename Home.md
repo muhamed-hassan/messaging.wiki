@@ -2,7 +2,7 @@
 
 ***
 
-# [How to get it:](https://activemq.apache.org/components/classic/download/classic-05-07-00)
+# [How to install it in local (development) environment:](https://activemq.apache.org/components/classic/download/classic-05-07-00)
 
 ![image](https://github.com/user-attachments/assets/df87dad9-3db9-4ab8-a55f-b981fbb8465b)
 

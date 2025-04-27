@@ -8,6 +8,26 @@
 
 ***
 
+# How to install it in testing or production environments:
+
+* Download activemq using [**wget**](https://www.gnu.org/software/wget/manual/wget.html)
+  - `wget http://archive.apache.org/dist/activemq/apache-activemq/5.7.0/apache-activemq-5.7.0-bin.tar.gz`
+
+* Unarchive it using [**tar**](https://www.commandlinux.com/man-page/man1/tar.1.html)
+  - `tar xf apache-activemq-5.7.0-bin.tar.gz`
+
+* Move the unarchived activemq into **/opt** directory
+  - `mv apache-activemq-5.7.0 /opt`
+
+* [Configure](https://github.com/muhamed-hassan/messaging-poc/tree/master/message-broker) activemq
+
+* Start up the activemq
+  - `cd /opt/apache-activemq-5.7.0/bin`
+  - `activemq`
+
+***
+***
+
 # Prerequisite:
 
 [CRUD operations example using a RESTful Web Service](https://github.com/muhamed-hassan/customer-service-api)

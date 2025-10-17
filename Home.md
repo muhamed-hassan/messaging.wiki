@@ -41,3 +41,7 @@
 ***
 
 To get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
+
+***
+
+![232040-faroe-islands](https://github.com/user-attachments/assets/810b517a-2142-435d-b7e6-6e0eda9a3047)

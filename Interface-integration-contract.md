@@ -1,3 +1,8 @@
+![255756-nature-mountain-forest-landscape-fog-lake-ultrahd-4k-wallpaper](https://github.com/user-attachments/assets/d988aa51-e7d6-4ffc-bbac-e9ebd7c51104)
+
+***
+***
+
 ### **[`AnalyticsController::prepareReportRequest()`](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/web/controllers/AnalyticsController.java)**
 
 - **Controller:** `AnalyticsController`

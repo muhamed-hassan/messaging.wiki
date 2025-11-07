@@ -13,19 +13,3 @@
     - Message consumers
 
 * Run analytics-api using IDE via [**`main()`**](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/Launcher.java)
-
-***
-
-# Useful tips regarding [analytics](https://en.wikipedia.org/wiki/Analytics) computation:
-
-* [Mathematics](https://en.wikipedia.org/wiki/Mathematics)
-
-* [Aggregate function](https://en.wikipedia.org/wiki/Aggregate_function)
-
-* [SQL > DML](https://en.wikipedia.org/wiki/Data_manipulation_language)
-  - [Select](https://en.wikipedia.org/wiki/Select_(SQL))
-  - [Join](https://en.wikipedia.org/wiki/Join_(SQL))
-  - [Group-By](https://en.wikipedia.org/wiki/Group_by_(SQL))
-  - [Having](https://en.wikipedia.org/wiki/Having_(SQL))
-
-* [Example](https://github.com/muhamed-hassan/messaging-poc/wiki/data-aggregation-example)

@@ -28,12 +28,6 @@
 ***
 ***
 
-# Prerequisite:
-
-[CRUD operations example using a RESTful Web Service](https://github.com/muhamed-hassan/customer-service-api)
-
-***
-
 # Description:
 
 [Messaging](https://en.wikipedia.org/wiki/Message-oriented_middleware) POC [(producer/consumer)](https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem) using a [message broker](https://en.wikipedia.org/wiki/Message_broker) called [ActiveMQ](https://en.wikipedia.org/wiki/Apache_ActiveMQ)

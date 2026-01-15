@@ -19,7 +19,7 @@
 * Move the unarchived activemq into **/opt** directory
   - `mv apache-activemq-5.7.0 /opt`
 
-* [Configure](https://github.com/muhamed-hassan/messaging-poc/tree/master/message-broker) activemq
+* [Configure](https://github.com/muhamed-hassan/messaging/tree/master/message-broker) activemq
 
 * Start up the activemq
   - `cd /opt/apache-activemq-5.7.0/bin`

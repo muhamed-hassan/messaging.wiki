@@ -12,4 +12,9 @@
     - Message producers 
     - Message consumers
 
-* Run analytics-api using IDE via [**`main()`**](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/Launcher.java)
+* Run analytics-api using:
+  - ```
+    mvn clean package
+    cd target
+    java -jar messaging-1.0.jar 
+    ```

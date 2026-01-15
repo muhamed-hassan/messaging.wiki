@@ -3,13 +3,13 @@
 ***
 ***
 
-### **[`AnalyticsController::prepareReportRequest()`](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/web/controllers/AnalyticsController.java)**
+### **[`AnalyticsController::prepareReportRequest()`](https://github.com/muhamed-hassan/messaging/blob/master/src/main/java/com/poc/web/controllers/AnalyticsController.java)**
 
 - **Controller:** `AnalyticsController`
 - **POST**  `/v1/analytics/cash-out-report`
 - **Request:**
   - Body: `{year: unsigned int32}`
-    - [Constraints](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/interfaces/rest/controllers/Validator.java):
+    - [Constraints](https://github.com/muhamed-hassan/messaging/blob/master/src/main/java/com/poc/interfaces/rest/controllers/Validator.java):
       - `year`
         - is invalid => allowed range is [(currentYear - 5), currentYear] AKA only 5 years backwards is allowed 
   - Headers:
@@ -44,7 +44,7 @@ curl --verbose --data '{ "year": "2023" }' --header "Content-Type: application/j
 
 ***
 
-### **[`AnalyticsController::getCashOutReport()`](https://github.com/muhamed-hassan/messaging-poc/blob/master/src/main/java/com/poc/web/controllers/AnalyticsController.java)**
+### **[`AnalyticsController::getCashOutReport()`](https://github.com/muhamed-hassan/messaging/blob/master/src/main/java/com/poc/web/controllers/AnalyticsController.java)**
 
 - **Controller:** `AnalyticsController`
 - **GET**  `/v1/analytics/cash-out-report/{year}`

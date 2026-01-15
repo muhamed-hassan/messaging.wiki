@@ -7,7 +7,7 @@
 * Run Message-Broker [`those configs`](https://github.com/muhamed-hassan/messaging/tree/master/message-broker)
   - [Connection configuration](https://github.com/muhamed-hassan/messaging/blob/master/src/main/resources/application.properties):
     - ![image](https://user-images.githubusercontent.com/17825804/230855718-5f523109-7589-4b91-ba81-78e0fd1c82bf.png)
-  - [Functionality configuration](https://github.com/muhamed-hassan/messaging/blob/master/src/main/java/com/poc/infrastructure/configs/JmsConfig.java)
+  - [Functionality configuration](https://github.com/muhamed-hassan/messaging/blob/master/src/main/java/com/poc/infrastructure/configs/messaging/JmsConfig.java)
     - Queues 
     - Message producers 
     - Message consumers

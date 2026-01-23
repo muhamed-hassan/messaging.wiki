@@ -12,9 +12,9 @@
     - Message producers 
     - Message consumers
 
-* Run an app using:
+* Run the below to able to get the app up and running:
   - ```
+    cd <projectRootDirectory>
     mvn clean package
-    cd target
-    java -jar <appName>-1.0.jar 
+    java -jar target\<appName>-1.0.jar 
     ```
